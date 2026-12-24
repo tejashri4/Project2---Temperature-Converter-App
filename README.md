@@ -1,6 +1,6 @@
 # Project2---Temperature-Converter-App
 
-# 🌡️ **Temperature Converter App**
+# 🌡️ **Temperature Converter App** 
 
 A clean and responsive **Temperature Converter Web App** using **HTML, CSS, and JavaScript**. Easily convert values between **Celsius, Fahrenheit, and Kelvin** with just one click.
 
